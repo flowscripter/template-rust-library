@@ -1,11 +1,9 @@
 # template-rust-library
 
-[![version](https://img.shields.io/github/v/release/flowscripter/template-rust-library?sort=semver)](https://github.com/flowscripter/template-rust-library/releases)
-[![build](https://img.shields.io/github/actions/workflow/status/flowscripter/template-rust-library/release-rust-library.yml)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml)
-[![coverage](https://codecov.io/gh/flowscripter/template-rust-library/branch/main/graph/badge.svg?token=EMFT2938ZF)](https://codecov.io/gh/flowscripter/template-rust-library)
-[![dependencies](https://deps.rs/repo/github/flowscripter/template-rust-library/status.svg)](https://deps.rs/crate/flowscripter_template_rust_library)
-[![rust doc](https://img.shields.io/docsrs/flowscripter_template_rust_library)](https://docs.rs/flowscripter_template_rust_library)
-[![license: MIT](https://img.shields.io/github/license/flowscripter/template-rust-library)](https://github.com/flowscripter/template-rust-library/blob/main/LICENSE)
+[![version](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/version.svg)](https://github.com/flowscripter/template-rust-library/releases)
+[![build](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/coverage.svg)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml?query=branch%3Amain)
+[![license](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/license.svg)](https://github.com/flowscripter/template-rust-library/blob/main/LICENSE)
 
 > Project template for a Rust library
 
@@ -28,6 +26,10 @@ flowscripter_template_rust_library = "^1"
 Build: `cargo build`
 
 Test: `cargo test`
+
+Coverage: CI runs the tests with `-Cinstrument-coverage` on nightly and
+`grcov` writes `coverage.lcov`. PRs must keep total and patch line coverage at
+or above the org default of 80%.
 
 Format: `cargo fmt`
 
