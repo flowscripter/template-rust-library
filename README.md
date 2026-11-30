@@ -1,8 +1,8 @@
 # template-rust-library
 
 [![version](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/version.svg)](https://github.com/flowscripter/template-rust-library/releases)
-[![build](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml)
-[![coverage](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/coverage.svg)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml?query=branch%3Amain)
+[![build](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-rust-library/actions/workflows/release-rust-library.yml?query=branch%3Amain+is%3Asuccess)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/coverage.svg)](https://github.com/flowscripter/template-rust-library/blob/badges/coverage.md)
 [![license](https://raw.githubusercontent.com/flowscripter/template-rust-library/badges/license.svg)](https://github.com/flowscripter/template-rust-library/blob/main/LICENSE)
 
 > Project template for a Rust library
